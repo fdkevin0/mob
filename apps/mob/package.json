@@ -18,7 +18,7 @@
 		"@mob/core": "workspace:*",
 		"@mob/tui": "workspace:*",
 		"@modelcontextprotocol/sdk": "1.32.2",
-		"commander": "14.0.3",
+		"commander": "15.1.0",
 		"imapflow": "2.11.0",
 		"mailparser": "3.14.3",
 		"marked": "16.4.2",
