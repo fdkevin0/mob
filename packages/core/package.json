@@ -18,14 +18,14 @@
 		"test": "bun test"
 	},
 	"dependencies": {
-		"@ai-sdk/anthropic": "4.0.105",
-		"@ai-sdk/openai-compatible": "3.0.92",
-		"ai": "7.0.173",
-		"hono": "4.13.18",
+		"@ai-sdk/anthropic": "4.0.113",
+		"@ai-sdk/openai-compatible": "3.0.98",
+		"ai": "7.0.187",
+		"hono": "4.13.23",
 		"zod": "4.6.7"
 	},
 	"devDependencies": {
 		"@sqlite.org/sqlite-wasm": "3.53.4-build2",
-		"@types/bun": "1.4.4"
+		"@types/bun": "1.4.5"
 	}
 }
